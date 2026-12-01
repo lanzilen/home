@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Lanzilen: prendas para acompañar tus momentos de descanso y bienestar."
+    />
+    <title>Lanzilen | Descansá. Sentite bien.</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg site-nav sticky-top">
+      <div class="container">
+        <a class="navbar-brand brand" href="#inicio">
+          <img
+            src="assets/logo_completo.png"
+            alt="Lanzilen"
+            class="brand-logo"
+            width="140"
+            height="60" /></a
+        ><button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#marca">La marca</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#colecciones">Colecciones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#mayoristas">Mayoristas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center gap-3 nav-social">
+            <a href="#" data-link="instagram" aria-label="Instagram"
+              ><i class="bi bi-instagram"></i></a
+            ><a href="#" data-link="whatsapp" aria-label="WhatsApp"
+              ><i class="bi bi-whatsapp"></i></a
+            ><a class="btn btn-pink btn-sm" href="#" data-link="store"
+              ><i class="bi bi-bag me-1"></i>Tienda online</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-photo"></div>
+        <div class="hero-shade"></div>
+        <div class="container hero-inner">
+          <div class="col-lg-6">
+            <p class="eyebrow">Lanzilen · Ropa de dormir</p>
+            <h1>El placer de <em>sentirte bien</em></h1>
+            <p class="lead-copy">
+              Diseñamos prendas para acompañar tus momentos de descanso y
+              bienestar.
+            </p>
+            <a class="btn btn-pink btn-lg" href="#marca"
+              >Conocé Lanzilen <i class="bi bi-arrow-right ms-2"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad" id="marca">
+        <div class="container">
+          <div class="row align-items-center g-4 g-lg-5">
+            <div class="col-lg-6">
+              <img
+                class="img-fluid rounded-photo"
+                src="assets/essence-dummy.jpg"
+                alt="Detalle de prenda rosa"
+              />
+            </div>
+            <div class="col-lg-6">
+              <p class="eyebrow">Nuestra historia</p>
+              <h2>Nuestra <em>esencia</em></h2>
+              <p>
+                Somos una marca familiar que combina comodidad, calidad y
+                detalles que hacen la diferencia.
+              </p>
+              <p>
+                Seleccionamos telas y cuidamos cada prenda con una revisión
+                manual para que disfrutes del mejor descanso.
+              </p>
+              <a class="btn btn-outline-pink mt-2" href="#" data-link="about"
+                >Conocé más sobre nosotros <i class="bi bi-arrow-right ms-2"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad pt-0" id="colecciones">
+        <div class="container">
+          <div class="text-center section-title">
+            <p class="eyebrow">Encontrá tu favorito</p>
+            <h2>Nuestras <em>colecciones</em></h2>
+          </div>
+          <div class="row g-3 g-md-4">
+            <div class="col-6 col-lg-3">
+              <a class="collection" href="#" data-link="catalog"
+                ><img src="assets/pijamas-dummy.jpg" alt="Pijamas" /><span
+                  >Pijamas</span
+                ></a
+              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <a class="collection" href="#" data-link="catalog"
+                ><img src="assets/camisones-dummy.jpg" alt="Camisones" /><span
+                  >Camisones</span
+                ></a
+              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <a class="collection" href="#" data-link="catalog"
+                ><img
+                  src="assets/batas-dummy.jpg"
+                  alt="Batas y mañanitas"
+                /><span>Batas y mañanitas</span></a
+              >
+            </div>
+            <div class="col-6 col-lg-3">
+              <a class="collection" href="#" data-link="catalog"
+                ><img src="assets/camisetas-dummy.jpg" alt="Camisetas" /><span
+                  >Camisetas</span
+                ></a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="container section-pad pt-0" id="mayoristas">
+        <div class="wholesale">
+          <img
+            src="assets/mayoristas-dummy.jpg"
+            alt="Prendas colgadas en un perchero"
+          />
+          <div class="wholesale-shade"></div>
+          <div class="wholesale-copy">
+            <p class="eyebrow">Para tu negocio</p>
+            <h2>¿Tenés un <em>comercio?</em></h2>
+            <p>Queremos que Lanzilen también forme parte de tu negocio.</p>
+            <a class="btn btn-pink" href="#" data-link="whatsapp"
+              >Conocé nuestra propuesta mayorista
+              <i class="bi bi-arrow-right ms-2"></i
+            ></a>
+          </div>
+          <div class="benefits">
+            <div><i class="bi bi-gem"></i>Calidad comprobada</div>
+            <div>
+              <i class="bi bi-handshake"></i>Condiciones comerciales especiales
+            </div>
+            <div><i class="bi bi-truck"></i>Envíos a todo el país</div>
+          </div>
+        </div>
+      </section>
+      <section class="container section-pad pt-0">
+        <div class="store-banner">
+          <h2>Comprá online</h2>
+          <p>Descubrí todos nuestros productos en nuestra tienda oficial.</p>
+          <a class="btn btn-light" href="#" data-link="store"
+            >Ir a la tienda online <i class="bi bi-arrow-right ms-2"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer id="contacto">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-3">
+            <a class="navbar-brand brand" href="#inicio">
+          <img
+            src="assets/logo_completo_footer.png"
+            alt="Lanzilen"
+            class="brand-logo-footer"
+            width="100"
+            height="40" /></a
+        >
+          </div>
+          <div class="col-lg-3 footer-social">
+            <a href="#" data-link="instagram"><i class="bi bi-instagram"></i></a
+            ><a href="#" data-link="whatsapp"><i class="bi bi-whatsapp"></i></a
+            ><a href="#" data-link="email"><i class="bi bi-envelope"></i></a>
+          </div>
+          <div class="col-lg-3 footer-links">
+            <a href="#" data-link="whatsapp">Contacto</a
+            ><a href="#" data-link="catalog">Catálogo</a
+            ><a href="#mayoristas">Mayoristas</a>
+          </div>
+          <div class="col-lg-3 text-lg-end tagline">
+            Descansá. Sentite bien.
+          </div>
+        </div>
+        <div class="copyright">
+          © <span id="year"></span> Lanzilen. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+    <a class="back-top" href="#inicio" aria-label="Volver arriba"
+      ><i class="bi bi-arrow-up"></i
+    ></a>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

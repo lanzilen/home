@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# home
+Sitio web de Lanzilen.com
+=======
 # Lanzilen landing page
 Landing responsive en HTML5, CSS y Bootstrap 5.3.3.
 
@@ -10,3 +14,4 @@ Landing responsive en HTML5, CSS y Bootstrap 5.3.3.
 Los íconos se implementan con Bootstrap Icons. Para cambiarlos, editá las clases `bi bi-...` del HTML. Las imágenes dummy se extrajeron del mockup visual y conviene reemplazarlas por fotografías originales antes de publicar. Bootstrap, Bootstrap Icons y Google Fonts se cargan por CDN.
 
 Para GitHub Pages: subí el contenido de esta carpeta a la raíz del repositorio y elegí Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
+>>>>>>> origin/develop
